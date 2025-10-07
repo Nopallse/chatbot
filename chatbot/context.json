@@ -1,0 +1,20 @@
+{
+  "project": {
+    "name": "whatsapp-bot-frontend",
+    "description": "Frontend sederhana WhatsApp Bot menggunakan React + Vite + Tailwind CSS untuk login QR dan kirim pesan WhatsApp melalui backend Golang.",
+    "framework": "React + Vite",
+    "language": "JavaScript",
+    "styling": "Tailwind CSS",
+    "backend_url": "http://localhost:8080",
+    "pages": [
+      "LoginQR.jsx",
+      "SendMessage.jsx"
+    ],
+    "features": [
+      "Menampilkan QR code untuk login WhatsApp",
+      "Kirim pesan WhatsApp via backend",
+      "Status koneksi (belum login / sudah login)"
+    ],
+    "port": 5173
+  }
+}

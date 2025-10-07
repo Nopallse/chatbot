@@ -1,0 +1,19 @@
+{
+  "project": {
+    "name": "whatsapp-bot-backend",
+    "description": "Backend sederhana WhatsApp Bot menggunakan Golang, Whatsmeow, dan MySQL. Mendukung login QR dan kirim pesan.",
+    "language": "Go",
+    "framework": "net/http",
+    "database": "MySQL",
+    "dependencies": [
+      "github.com/tulir/whatsmeow",
+      "github.com/go-sql-driver/mysql"
+    ],
+    "features": [
+      "Login WhatsApp via QR code",
+      "Kirim pesan WhatsApp",
+      "Simpan session WhatsApp ke MySQL"
+    ],
+    "port": 8080
+  }
+}
